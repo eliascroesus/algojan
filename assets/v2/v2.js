@@ -12,7 +12,7 @@ const V2 = {
     rating: "",             // average rating, e.g. "4.9" — Jan's real Whop rating (hidden until filled in)
     reviews: "",            // number of reviews, e.g. "162" (hidden until filled in)
     reviewsLink: "https://whop.com/algo-world-db94/",   // where people can read the reviews
-    members: "2,200+",      // people in the community
+    members: "2,900+",      // people in the community
     // Always-true items shown after the ones above. Add a payouts total here only once you can back it up.
     extras: [["Full bundle", "included"], ["50%", "off today"]],
   },
