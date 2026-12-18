@@ -13,7 +13,7 @@ gold buttons, list of bonuses with prices). Plain static HTML, CSS and JS with n
 
 The dark page is the main page now. `/`, `/bots` and `/v2/discord` all redirect to `/ai-trading` (see `vercel.json`).
 Every "Get Access Now" button goes straight to Jan's Whop product page
-(https://whop.com/algo-world-db94/products/bots-community/). There's no form on this page.
+(https://whop.com/algo-world-db94/propfirmbundle/). There's no form on this page.
 
 ### Admin: `/admin`
 
